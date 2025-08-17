@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAYMENT GUNZZ STORE</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a0000, #000000);
+      color: #ff3c00;
+      font-family: 'Share Tech Mono', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      border: 2px solid #ff3c00;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px #ff3c00;
+      animation: fadeIn 1s ease-in-out;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      animation: typing 3s steps(30, end), blink-caret 0.8s step-end infinite;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid rgba(255, 255, 255, 0.7);
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink-caret {
+      50% { border-color: transparent; }
+    }
+
+    p {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+
+    .highlight {
+      color: white;
+      background-color: #ff3c00;
+      padding: 5px 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ff3c00;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SELAMAT DATANG</h1>
+    <p>DI PAYMENT GUNZZ STORE</p>
+    <p><span class="highlight">DANA : 082322070663</span></p>
+    <p><span class="highlight">GOPAY : 081227806235</span></p>
+  </div>
+</body>
+</html>
